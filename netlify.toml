@@ -1,0 +1,7 @@
+# Netlify configuration for iheard static site
+[build]
+  publish = "dist"
+  command = ""
+
+[build.environment]
+  NODE_VERSION = "18"
