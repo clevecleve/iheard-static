@@ -1,0 +1,40 @@
+{
+  "background_color": "#ffffff",
+  "description": "Cancer Council Site",
+  "dir": "ltr",
+  "display": "standalone",
+  "icons": [
+    {
+      "sizes": "32x32",
+      "src": "/assets/images/CCA_Favicon_32x32-94b4096f.png",
+      "type": "image/png"
+    },
+    {
+      "sizes": "144x144",
+      "src": "/assets/images/CCA_Favicon_144x144-0f35e695.png",
+      "type": "image/png"
+    },
+    {
+      "sizes": "180x180",
+      "src": "/assets/images/CCA_Favicon_180x180-48e518ab.png",
+      "type": "image/png"
+    },
+    {
+      "sizes": "192x192",
+      "src": "/assets/images/CCA_Favicon_192x192-0a00a1bf.png",
+      "type": "image/png"
+    },
+    {
+      "sizes": "512x512",
+      "src": "/assets/images/CCA_Favicon_512x512-b96f058a.png",
+      "type": "image/png"
+    }
+  ],
+  "lang": "en-AU",
+  "name": "Cancer Council",
+  "orientation": "portrait",
+  "scope": "/",
+  "short_name": "Cancer Council",
+  "start_url": "/",
+  "theme_color": "#0f1e64"
+}

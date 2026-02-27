@@ -1,0 +1,3 @@
+# Redirect any residual /iheard/* URLs (e.g. from JS bundles)
+/iheard  /  301
+/iheard/*  /:splat  301

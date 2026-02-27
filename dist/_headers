@@ -1,0 +1,17 @@
+# PDFs served without file extension — set Content-Type so browsers open inline
+/assets/pdf/*
+  Content-Type: application/pdf
+  Content-Disposition: inline
+  Cache-Control: public, max-age=31536000, immutable
+
+# Immutable cache for hashed Next.js bundles
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Long cache for audio (large files, don't change)
+/assets/audio/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Images
+/assets/images/*
+  Cache-Control: public, max-age=86400
